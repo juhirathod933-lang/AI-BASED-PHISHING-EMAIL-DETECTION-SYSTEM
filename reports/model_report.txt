@@ -1,0 +1,93 @@
+
+        ============================================================
+        PHISHING EMAIL DETECTION MODEL REPORT
+        ============================================================
+        
+        Generated on: 2026-05-22 18:37:26
+        
+        ============================================================
+        MODEL PERFORMANCE SUMMARY
+        ============================================================
+        
+        
+        AI Naive Bayes:
+        -------------
+        Accuracy:  1.0000
+        Precision: 1.0000
+        Recall:    1.0000
+        F1-Score:  1.0000
+        CV Mean:   1.0000 ± 0.0000
+        
+        Classification Report:
+                      precision    recall  f1-score   support
+
+        Safe       1.00      1.00      1.00        52
+    Phishing       1.00      1.00      1.00        87
+
+    accuracy                           1.00       139
+   macro avg       1.00      1.00      1.00       139
+weighted avg       1.00      1.00      1.00       139
+
+        
+        ------------------------------------------------------------
+        
+        AI Logistic Regression:
+        -------------
+        Accuracy:  0.9928
+        Precision: 0.9886
+        Recall:    1.0000
+        F1-Score:  0.9943
+        CV Mean:   0.9891 ± 0.0068
+        
+        Classification Report:
+                      precision    recall  f1-score   support
+
+        Safe       1.00      0.98      0.99        52
+    Phishing       0.99      1.00      0.99        87
+
+    accuracy                           0.99       139
+   macro avg       0.99      0.99      0.99       139
+weighted avg       0.99      0.99      0.99       139
+
+        
+        ------------------------------------------------------------
+        
+        AI Random Forest:
+        -------------
+        Accuracy:  1.0000
+        Precision: 1.0000
+        Recall:    1.0000
+        F1-Score:  1.0000
+        CV Mean:   1.0000 ± 0.0000
+        
+        Classification Report:
+                      precision    recall  f1-score   support
+
+        Safe       1.00      1.00      1.00        52
+    Phishing       1.00      1.00      1.00        87
+
+    accuracy                           1.00       139
+   macro avg       1.00      1.00      1.00       139
+weighted avg       1.00      1.00      1.00       139
+
+        
+        ------------------------------------------------------------
+        
+        ============================================================
+        BEST MODEL
+        ============================================================
+        
+        Best Model: AI Naive Bayes
+        Best Accuracy: 1.0000
+        
+        ============================================================
+        RECOMMENDATIONS
+        ============================================================
+        
+        1. The AI Naive Bayes model shows the highest accuracy for phishing detection.
+        2. Consider implementing this model in production.
+        3. Regular retraining recommended with new phishing patterns.
+        4. Monitor precision-recall tradeoff for business requirements.
+        
+        ============================================================
+        
